@@ -1,0 +1,36 @@
+{
+    "$schema": "https://json.schemastore.org/prettierrc",
+    "semi": true,
+    "tabWidth": 4,
+    "singleQuote": false,
+    "printWidth": 120,
+    "trailingComma": "none",
+    "endOfLine": "auto",
+    "plugins": ["prettier-plugin-organize-attributes"],
+    "attributeGroups": [
+        "^(v-bind)?:?is$|^v-is$",
+        "^v-(if|else-if|else|show|cloak)$",
+        "^v-for$",
+        "^v-(once|pre)$",
+        "^(v-bind)?:?id$",
+        "^(v-bind)?:?(ref|key)$",
+        "^v-model",
+        "^(v-bind)?:?class$",
+        "^(v-bind)?:?label$",
+        "^v-(?!bind|on|slot|model|if|else|show|cloak|for|once|pre|text|html)",
+        "$DEFAULT",
+        "^(@|v-on)",
+        "^v-(text|html)$"
+    ],
+    "attributeSort": "NONE",
+    "overrides": [
+        {
+            "files": ["*.js", "*.mjs", "*.cjs", "*.ts", "*.vue", "*.css"],
+            "options": {
+                "tabWidth": 4,
+                "printWidth": 120,
+                "singleAttributePerLine": true
+            }
+        }
+    ]
+}

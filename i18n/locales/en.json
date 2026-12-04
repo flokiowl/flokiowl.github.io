@@ -1,0 +1,133 @@
+{
+    "meta": {
+        "title": "Andrii Holub, frontend developer",
+        "description": "Andrii Holub, senior frontend developer from Kyiv. Vue 3 and TypeScript, banking software, event platforms."
+    },
+    "nav": {
+        "cases": "Case studies",
+        "experience": "Experience",
+        "projects": "Projects",
+        "skills": "Skills",
+        "contact": "Contact"
+    },
+    "header": {
+        "switchLanguage": "Українською",
+        "themeToDark": "Switch to dark theme",
+        "themeToLight": "Switch to light theme"
+    },
+    "hero": {
+        "name": "Andrii Holub",
+        "role": "Senior frontend developer in Kyiv",
+        "lead": "Seven years of building web interfaces, mostly in Vue and TypeScript. These days I work on internal banking tools: card issuance, accounting, tariff setup. Before that I spent three years on an event ticketing platform.",
+        "downloadCv": "Download CV (PDF)",
+        "telegram": "Message me on Telegram"
+    },
+    "cases": {
+        "title": "Case studies",
+        "stack": "Stack",
+        "items": {
+            "bank": {
+                "title": "Internal tools for bank branches",
+                "context": "Ornament Soft Solutions, 2023 to now",
+                "paragraphs": [
+                    "Bank branch staff rely on internal web services for card issuance, accounting and tariff grid setup. I build and maintain the front end of these tools.",
+                    "Most of the work is forms and tables: dynamic forms with complex validation, and tables that stay usable with large volumes of banking data.",
+                    "The front end talks to a microservice backend over GraphQL and REST. I take tasks from breakdown through to build and deployment in GitLab CI/CD.",
+                    "These systems are internal, so instead of screenshots there is a sketch of how the pieces connect."
+                ]
+            },
+            "regtoevent": {
+                "title": "Moving a ticketing platform to Vue",
+                "context": "RegToEvent, 2020 to 2023",
+                "paragraphs": [
+                    "RegToEvent is a SaaS platform for event registration and ticketing. When I joined, its front end was written in plain JavaScript. I refactored it and moved it to Vue, then took over the parts organizers and attendees use most.",
+                    "That meant events, tickets and promo codes; attendee accounts, sign-in and registration forms; payment integration; and a landing page builder for organizers.",
+                    "I also built the attendee check-in module and was on site during live events to support it."
+                ],
+                "link": "Visit regtoevent.com",
+                "imageAlt": "RegToEvent home page"
+            },
+            "seats": {
+                "title": "A seat map designer for event venues",
+                "context": "RegToEvent, 2020 to 2023",
+                "paragraphs": [
+                    "To sell seated tickets, every venue needs a map: rows, tables, sections, a stage. Organizers had no way to draw one themselves, so I built an editor for it from scratch in SVG.",
+                    "Organizers place single rows, blocks of rows, curved rows and tables, add shapes and labels, and export the layout as SVG or JSON for the ticketing side.",
+                    "The hard part of a drawing tool is making it feel predictable: snapping to a grid, selecting many objects at once, panning and zooming without losing your place."
+                ],
+                "link": "Open the editor demo"
+            }
+        }
+    },
+    "diagram": {
+        "label": "Diagram: a Vue front end talks over GraphQL and REST to card, accounting and tariff services; GitLab CI/CD builds and deploys it.",
+        "frontend": "Vue 3 front end",
+        "api": "GraphQL / REST",
+        "cards": "Cards",
+        "accounting": "Accounting",
+        "tariffs": "Tariffs",
+        "pipeline": "GitLab CI/CD: build and deploy"
+    },
+    "experience": {
+        "title": "Experience",
+        "jobs": {
+            "ornament": {
+                "role": "Senior frontend developer",
+                "period": "2023 to now",
+                "line": "Internal web services for a bank’s branch operations."
+            },
+            "regtoevent": {
+                "role": "Middle frontend developer",
+                "period": "2020 to 2023",
+                "line": "Event ticketing SaaS: the move to Vue, ticketing, payments, seat maps, check-in."
+            },
+            "softpro": {
+                "role": "Junior frontend developer",
+                "period": "2019 to 2020",
+                "line": "Responsive sites for public and commercial clients: GIS, geoportals, e-commerce."
+            }
+        }
+    },
+    "projects": {
+        "title": "Other projects",
+        "open": "Open site",
+        "items": {
+            "websli": {
+                "description": "Online booking, quizzes, QR menus and payments in one service, with a shared CRM."
+            },
+            "lmska": {
+                "description": "Platform for online courses and employee training: courses, landing pages, payments, analytics."
+            },
+            "eConstruction": {
+                "description": "Public portal of Ukraine’s state electronic system for construction."
+            }
+        }
+    },
+    "skills": {
+        "title": "Skills",
+        "tools": "Tools I use",
+        "education": "Education",
+        "languages": "Languages"
+    },
+    "contact": {
+        "title": "Contact",
+        "text": "Telegram is the fastest way to reach me. Email and LinkedIn work too.",
+        "location": "Kyiv, Ukraine"
+    },
+    "education": {
+        "school": "National University of Food Technologies",
+        "degree": "Bachelor’s in hotel and restaurant business",
+        "period": "2013 to 2017"
+    },
+    "spokenLanguages": {
+        "ukrainian": {
+            "name": "Ukrainian",
+            "level": "native"
+        },
+        "english": {
+            "name": "English",
+            "level": "intermediate (B1)"
+        }
+    },
+    "footer": "© {year} Andrii Holub"
+}
