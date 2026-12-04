@@ -27,10 +27,10 @@
         "stack": "Stack",
         "items": {
             "bank": {
-                "title": "Internal tools for bank branches",
+                "title": "Internal tools for a bank",
                 "context": "Ornament Soft Solutions, 2023 to now",
                 "paragraphs": [
-                    "Bank branch staff rely on internal web services for card issuance, accounting and tariff grid setup. I build and maintain the front end of these tools.",
+                    "Bank staff rely on internal web services for card issuance, accounting, tariff grid setup and other operational tasks. I build and maintain the front end of these tools.",
                     "Most of the work is forms and tables: dynamic forms with complex validation, and tables that stay usable with large volumes of banking data.",
                     "The front end talks to a microservice backend over GraphQL and REST. I take tasks from breakdown through to build and deployment in GitLab CI/CD.",
                     "These systems are internal, so instead of screenshots there is a sketch of how the pieces connect."
@@ -74,7 +74,7 @@
             "ornament": {
                 "role": "Senior frontend developer",
                 "period": "2023 to now",
-                "line": "Internal web services for a bank’s branch operations."
+                "line": "Internal web services for a bank’s operations."
             },
             "regtoevent": {
                 "role": "Middle frontend developer",
